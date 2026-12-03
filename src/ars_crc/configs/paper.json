@@ -1,0 +1,16 @@
+{
+  "budgets_percent": [25, 50, 75],
+  "runs": 30,
+  "first_seed": 42,
+  "candidate_size": 25,
+  "cluster_radius": 1,
+  "cluster_max_fraction": 0.04,
+  "cluster_seed": 42,
+  "max_tokens": 512,
+  "pca_variance": 0.95,
+  "katz_alpha": 0.1,
+  "codegpt_model": "microsoft/CodeGPT-small-java",
+  "codebert_model": "microsoft/codebert-base",
+  "graphcodebert_model": "microsoft/graphcodebert-base",
+  "unixcoder_model": "microsoft/unixcoder-base"
+}
